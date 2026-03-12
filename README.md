@@ -1,6 +1,7 @@
 # Where Words Tunes
 
-- Branch: Yanyun Sixteen Tones (燕云十六声 - Where Winds Meet)
+- Branch: Yanyun Sixteen Tones (燕云十六声 - Yến Vân Thập Lục Thanh)
+- Language: Vietnamese
 
 ## Tools for auto patch language
 
