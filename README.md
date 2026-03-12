@@ -4,4 +4,4 @@
 
 ## Tools for auto patch language
 
-[Download](https://github.com/Dy0ne/wwtunes-yanyun/releases/tag/tools)
+[Download](https://github.com/Dy0ne/WWTunes/releases)
